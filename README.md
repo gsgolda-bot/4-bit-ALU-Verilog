@@ -49,7 +49,6 @@ Live simulation: https://edaplayground.com/x/tZet
 ## Results
 All 24 tests pass (every operation plus flag edge cases such as carry on 15+1, overflow on 7+1 and borrow on 3-5).
 
-![Setup](images/eda-playground-setup.png)
 ![Console](images/console-output.png)
 ![Waveform](images/waveform.png)
 
