@@ -1,4 +1,4 @@
-# 4-bit ALU in Verilog HDL ⚙️
+# 4-bit ALU in Verilog HDL
 
 A 4-bit Arithmetic Logic Unit with 16 operations and 4 status flags, designed and simulated in Verilog HDL using EDA Playground (Icarus Verilog), with a self-checking testbench.
 
